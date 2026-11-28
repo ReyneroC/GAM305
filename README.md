@@ -250,3 +250,28 @@ Going forward, I would improve the process by establishing clearer integration o
 My primary focus has been delivering functional gameplay systems that can be reviewed, tested, and integrated without replacing existing team contributions.
 
 **Current Status:** Three development pull requests submitted for team review. Final combined-project acceptance remains pending.
+
+#### Cashis Reynero Individual Contribution 
+
+Throughout the development of our alpha release, my primary responsibility has been repo management, level design, project management and coordinating efforts between team members
+I completed the initial block out of four of the five rooms, fifth room pending. 
+I established the projects initial level structure using the third person template in UE. 
+With the help of the entire team, I coordinated development responsibilities and communication between team members. 
+I attempted to facilitate a pipeline to generate 3d assets using an 8-bit style artwork that fits our dark carnival theme, though this process can be conclusively called a failure. 
+
+#### QA and Testing Reflection
+One of the the most successful aspects of our testing process was identifying technical issues during development rather than waiting until the final integration of our project. Testing Individual components allowed us to better isolate issues and determine cause. During the development of the level, I encountered issues with floor collision and doorways appearing differently in the editor than they did during gameplay. These issues required troubleshooting within UE and reviewing the affected level geometry and configurations. One area where I believe our team could improve is the frequency of integration testing. Although individual gameplay systems have demonstrated functionality within their respective testing environments, we still need to verify that these systems function properly when fully integrated. Moving forward, I would establish more frequent checkpoints and clearer communication. 
+
+#### Development Tools and Techniques
+UE, GitHub and Discord have been the most prominent tools used. 
+
+#### Initial Game Design Analysis
+Our initial approach to analyzing the game design document focused on combining the creative interests and technical strengths of our team members. By establishing a room based level structure, we were able to divide development responsibilities and provide individual members with a foundation for implementing their assigned gameplay mechanics. 
+
+#### Remaining Development Priorities
+Complete the fifth room blockout 
+Complete environmental asset development and placement
+Integrate individual systems to the final product
+Conduct comprehensive testing of the combined project
+Document and resolve remaining bugs
+Verify final project meets the rubrics guidelines. 
