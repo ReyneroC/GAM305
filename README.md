@@ -383,6 +383,8 @@ I attempted to facilitate a pipeline to generate 3d assets using an 8-bit style 
 
 #### QA and Testing Reflection
 One of the the most successful aspects of our testing process was identifying technical issues during development rather than waiting until the final integration of our project. Testing Individual components allowed us to better isolate issues and determine cause. During the development of the level, I encountered issues with floor collision and doorways appearing differently in the editor than they did during gameplay. These issues required troubleshooting within UE and reviewing the affected level geometry and configurations. One area where I believe our team could improve is the frequency of integration testing. Although individual gameplay systems have demonstrated functionality within their respective testing environments, we still need to verify that these systems function properly when fully integrated. Moving forward, I would establish more frequent checkpoints and clearer communication. 
+### Ashley Bougher Individual contribution
+Individual Contribution- I worked along with the main menu, making sure the design fit well with the theme of the game. I also made sure the color scheme of the buttons flowed well and that the buttons, when you hovered over them or clicked on them, presented a different color. 
 
 #### Development Tools and Techniques
 UE, GitHub and Discord have been the most prominent tools used. 
