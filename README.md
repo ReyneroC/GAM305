@@ -251,6 +251,128 @@ My primary focus has been delivering functional gameplay systems that can be rev
 
 **Current Status:** Three development pull requests submitted for team review. Final combined-project acceptance remains pending.
 
+---
+
+## Dark Carnival - Beta and Final Release Development Plan
+
+**Planning Date:** November 24, 2026  
+**Team:** Blue Team  
+**Team Lead:** Cashis Reynero  
+**Target Final Submission:** December 13, 2026  
+**Engine:** Unreal Engine 5.8.4
+
+### Current Development Status
+
+The project has transitioned from Alpha into Beta development. Pull requests #13, #14, #15 and #16 have been merged into the main branch.
+
+The existing gameplay foundation includes player movement, camera controls, combat, health, enemy AI, randomized enemy spawning, key inventory, locked doors and room progression. Main menu assets have also been integrated.
+
+Core gameplay systems have passed previous local or private staging tests. Regression testing on the combined main branch and final gameplay environment remains necessary.
+
+### Project Management
+
+Development tasks are organized through the [GAM 305 - Dark Carnival Project](https://github.com/users/ReyneroC/projects/4).
+
+The project contains 13 primary development issues and nine supporting sub-issues, organized using the following statuses:
+
+- **Todo:** Work awaiting development.
+- **In Progress:** Work actively being developed.
+- **Ready for Testing:** Implemented functionality awaiting verification.
+- **Done:** Work completed and verified.
+
+Team members should update their assigned issues as work progresses and document any problems affecting their deadlines.
+
+### Team Responsibilities
+
+| Team Member | Responsibilities |
+| --- | --- |
+| Cashis Reynero | Team leadership, five-room level construction, gameplay actor placement, level configuration and submission coordination. |
+| Colin Farrington | Puzzle design, puzzle programming, room completion conditions and basic combat animation. |
+| Ashley Bougher and Charlie Witzel | Environment artwork, materials, textures, enemy visual design, puzzle artwork, main menu and gameplay UI. |
+| Angel Morales | Victory condition, gameplay system maintenance, technical integration, programming assistance, GitHub organization, QA and final build verification. |
+
+Detailed responsibilities, individual assignments, completion checklists and deadlines are maintained within GitHub Issues and the Project board.
+
+### Development Schedule
+
+| Date | Development Target |
+| --- | --- |
+| November 27 | Finalize puzzle designs and confirm course requirements. |
+| November 29 | Initial integrated gameplay regression and Beta checkpoint. |
+| November 30 | Complete reusable room materials and color palette. |
+| December 3 | Complete room layout and core gameplay integration tasks. |
+| December 4 | Complete enemy visuals, HUD, puzzle artwork and victory functionality. |
+| December 5 | Complete room puzzles, environmental artwork and gameplay menus. |
+| December 6 | Complete an integrated, playable game and verify rubric requirements. |
+| December 7–9 | Integrated testing, bug correction and regression testing. |
+| December 10–11 | Final regression and packaged build verification. |
+| December 12 | Final documentation and release preparation. |
+| December 13 | Target final submission. |
+
+These are internal development targets. Official course submission deadlines take precedence.
+
+### Minimum Release Requirements
+
+- [ ] Functional main menu.
+- [ ] Five playable rooms of varying sizes.
+- [ ] Functional puzzles and room completion conditions.
+- [ ] Sequential room progression.
+- [ ] Functional player movement, combat and health.
+- [ ] Functional ground and flying enemies.
+- [ ] Randomized enemy spawning and countdown.
+- [ ] Functional player interaction and locked doors.
+- [ ] Completed enemy visual designs.
+- [ ] Readable gameplay HUD and controls.
+- [ ] Consistent Dark Carnival theme.
+- [ ] Fully textured playable environment.
+- [ ] Functional death and restart behavior.
+- [ ] Clearly identified victory condition.
+- [ ] All required scenario elements.
+- [ ] At least four approved additional elements.
+- [ ] No known game-breaking defects.
+
+Power and Access Control is outside the current development scope. Existing gameplay systems should be reused wherever possible.
+
+### Updated QA and Testing Plan
+
+The Module Three QA and Testing Plan remains the foundation for testing. Previous test results are retained in the Module Four Project Log.
+
+New testing will focus on the integrated main branch and final release candidate.
+
+| Test Area | Expected Result | Current Status |
+| --- | --- | --- |
+| Player movement and camera | All controls function correctly. | Pending regression |
+| Player combat | Attacks damage both enemy types. | Pending regression |
+| Player health and death | Damage and death conditions function correctly. | Pending regression |
+| Ground and flying AI | Enemies navigate, pursue and attack correctly. | Pending regression |
+| Enemy spawning | Enemies spawn at randomized intervals. | Pending regression |
+| Countdown display | Countdown updates and resets correctly. | Pending integration testing |
+| Key inventory and locked doors | Keys can be acquired and matching doors unlocked. | Pending regression |
+| Room progression | Rooms unlock sequentially without unintended bypasses. | Pending integration testing |
+| Room puzzles | All five puzzles can be completed. | Pending development and testing |
+| Enemy visuals | Both enemies display correctly without affecting functionality. | Pending development and testing |
+| Main menu and HUD | Menus, buttons and gameplay displays function correctly. | Pending integration testing |
+| Death and restart | Restarting correctly resets gameplay. | Pending integration testing |
+| Victory condition | Completing all required rooms triggers victory. | Pending development and testing |
+| Environment | All playable rooms are textured and navigable. | Pending development and testing |
+| Course requirements | Required scenario and additional elements are present. | Pending requirements verification |
+| Full gameplay | The game can be completed without blocking defects. | Pending final testing |
+| Packaged build | The packaged game launches and functions correctly. | Pending final testing |
+
+Testing results must identify the tested build, tester, date and actual outcome. Failed tests should be documented through GitHub Issues and retested following corrections.
+
+### Remaining Requirements Confirmation
+
+The team must confirm the exact required scenario elements, four selected additional elements and official course milestone deadlines before final release.
+
+### Angel Morales - Individual Project Organization Contribution
+
+I reviewed the existing repository, development progress and outstanding tasks. I reorganized the GitHub Issues, established development deadlines, created supporting sub-issues and configured the shared Project board to improve task visibility, coordination and accountability.
+
+The updated development plan preserves existing gameplay systems and individual contributions while identifying the remaining work required for Beta and final release.
+
+Generative AI assisted with repository assessment, project organization, task descriptions and administrative documentation. Development contributions and testing results remain the responsibility of the individual team members.
+
 #### Cashis Reynero Individual Contribution 
 
 Throughout the development of our alpha release, my primary responsibility has been repo management, level design, project management and coordinating efforts between team members
