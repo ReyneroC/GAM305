@@ -399,3 +399,31 @@ Integrate individual systems to the final product
 Conduct comprehensive testing of the combined project
 Document and resolve remaining bugs
 Verify final project meets the rubrics guidelines. 
+
+## Module Six Project Log - Team Reflection
+
+**Contributor: Angel Morales**
+
+### What Went Well
+
+The team made progress toward integrating the individual gameplay systems into the overall project. Developing systems independently allowed team members to work on different responsibilities without constantly interfering with each other's work. From an artistic standpoint, this provides a foundation for incorporating environmental assets, interactive objects, and user interface elements into the level while maintaining the intended carnival theme.
+
+### What Went Wrong
+
+One of the challenges was the separation between individual system development and level integration. Although individual systems were developed and tested, their functionality within the completed environment required additional verification. This also affected the artistic process because asset placement, collision, lighting, and visual indicators depend on how the gameplay systems function within each room. Earlier integration would have provided more time to identify and correct these issues before the final release.
+
+### Integration of Previous Evaluations
+
+The Module Three QA and Testing Plan established a foundation for testing individual objects, gameplay systems, and the overall level. The Alpha and Beta stages demonstrated the importance of testing individual features before evaluating them collectively. During the final release stage, this approach should extend beyond technical functionality to include environmental consistency, textures, lighting, interface readability, and visual feedback. Previous evaluations also highlighted the need for regression testing after integrating new assets and gameplay systems.
+
+### What I Would Do Differently
+
+I would establish earlier integration deadlines and schedule regular reviews between the programming and art teams. I would also introduce a dedicated artistic QA checklist covering asset placement, missing textures, lighting, collision, visual consistency, and the visibility of interactive objects. Establishing a shared visual reference and asset standards earlier in development would help maintain consistency and reduce unnecessary revisions.
+
+### Tools and Techniques That Were Not Helpful
+
+GitHub, Discord, and Unreal Engine were useful throughout development. However, relying too heavily on independent feature branches without frequent integration was less effective. While this approach supported parallel development, it limited opportunities to evaluate how individual systems and artistic assets worked together. I would continue using feature branches but establish more frequent integration checkpoints and require testing within the shared environment before considering a feature complete.
+
+Overall, I believe closer collaboration between programming, level design, and art development would improve both the functionality and visual quality of future projects.
+
+**AI Usage Acknowledgment:** ChatGPT was used to assist with organizing and refining this reflection.
