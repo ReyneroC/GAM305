@@ -427,3 +427,28 @@ GitHub, Discord, and Unreal Engine were useful throughout development. However, 
 Overall, I believe closer collaboration between programming, level design, and art development would improve both the functionality and visual quality of future projects.
 
 **AI Usage Acknowledgment:** ChatGPT was used to assist with organizing and refining this reflection.
+
+###Cashis Reynero Module 5 Individual Contribution
+###What Went Well
+
+Despite internal disagreements regarding creative differences and the overall direction of the project, the team has continued to make progress toward the final release. Angel has taken on a tremendous workload throughout development, and her contributions have been instrumental in moving the project forward. From a level design standpoint, all five rooms have been established, and locked doors and corresponding keys have been implemented to control player progression. Although the team has encountered challenges, we have continued working toward completing the project.
+
+###What Went Wrong
+
+As the team leader, I believe I failed to adequately prepare the team for production. I did not elaborate on the creative direction of the project well enough, nor did I ensure that everyone had a mutual understanding of the project's overall scope and expectations. This contributed to confusion, creative disagreements, and inconsistencies throughout development. I take responsibility for not establishing a clearer foundation before production began.
+
+###Integration of Previous Evaluations
+
+Previous evaluations helped identify the importance of testing individual mechanics before integrating them into the complete level. This approach was applied when testing the ring toss physics, environmental collision, and key and door interactions. These evaluations also reinforced the importance of maintaining a functional shared repository and verifying functionality after merging contributions.
+
+###What I Would Do Differently
+
+I would establish better lines of communication among all team members and ensure that production did not begin until the full scope, creative direction, and expectations of the project were understood and mutually agreed upon. I would also establish clearer individual responsibilities and conduct more frequent team evaluations throughout development. I believe this approach would eliminate unnecessary confusion, mitigate internal disagreements, and create a more cohesive and efficient development process.
+
+###Tools and Techniques That Were Not Helpful
+
+Although Unreal Engine, GitHub, and Discord were beneficial, the extensive time spent experimenting with AI-generated assets and voxel-remeshing techniques was not particularly productive. Additionally, developing mechanics independently for extended periods made it more difficult to identify compatibility issues. Earlier integration and simpler asset development techniques would have improved development efficiency.
+
+###Beta Completion and Final Release Schedule
+
+The project has progressed into the Beta stage, with the five-room environment established and player progression through locked doors and keys implemented. The remaining development period should focus on completing gameplay integration, resolving outstanding bugs, refining environmental presentation, and conducting comprehensive playtesting. The priority moving forward is ensuring that all gameplay mechanics function cohesively and that the project meets the final release requirements.
