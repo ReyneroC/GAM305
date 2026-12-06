@@ -431,7 +431,7 @@ Overall, I believe closer collaboration between programming, level design, and a
 ###Cashis Reynero Module 5 Individual Contribution
 ###What Went Well
 
-Despite internal disagreements regarding creative differences and the overall direction of the project, the team has continued to make progress toward the final release. Angel has taken on a tremendous workload throughout development, and her contributions have been instrumental in moving the project forward. From a level design standpoint, all five rooms have been established, and locked doors and corresponding keys have been implemented to control player progression. Although the team has encountered challenges, we have continued working toward completing the project.
+Despite internal disagreements regarding creative differences and the overall direction of the project, the team has continued to make progress toward the final release. Angel has taken on a tremendous workload throughout development, and his contributions have been instrumental in moving the project forward. From a level design standpoint, all five rooms have been established, and locked doors and corresponding keys have been implemented to control player progression. Although the team has encountered challenges, we have continued working toward completing the project.
 
 ###What Went Wrong
 
