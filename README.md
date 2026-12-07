@@ -455,3 +455,27 @@ Although Unreal Engine, GitHub, and Discord were beneficial, the extensive time 
 ## Module 6 Individual Contribution: Helped make the HUD font stand out to match my design of the main menu 
 
 The project has progressed into the Beta stage, with the five-room environment established and player progression through locked doors and keys implemented. The remaining development period should focus on completing gameplay integration, resolving outstanding bugs, refining environmental presentation, and conducting comprehensive playtesting. The priority moving forward is ensuring that all gameplay mechanics function cohesively and that the project meets the final release requirements.
+
+### Module Six Project Log – Team Reflection
+
+Cashis Reynero
+
+###What Went Well
+
+This stage of development allowed the project to transition from a predominantly functional prototype into an environment with a more recognizable identity. My contributions included implementing atmospheric lighting, environmental fog, custom keys and doors, and improving the overall presentation of the individual rooms. These additions helped establish a darker and more immersive carnival experience.
+
+###What Went Wrong
+
+Balancing artistic quality with the remaining development time proved challenging. Creating original assets required considerably more time than initially anticipated, limiting the amount of environmental detail I could incorporate. Additionally, introducing artistic elements into an environment with established gameplay systems required careful consideration to avoid interfering with the work of other team members.
+
+###Integration of Previous Evaluations
+
+Drawing from previous evaluations, I prioritized completing essential features before pursuing additional visual enhancements. Rather than attempting to perfect every individual asset, I concentrated on improvements that would have the greatest impact on the player's experience while preserving existing gameplay functionality.
+
+###What I Would Do Differently
+
+In future projects, I would establish an organized asset library, standardized artistic requirements, and individual production deadlines. I would also incorporate regular artistic reviews throughout development to identify visual inconsistencies earlier and reduce unnecessary revisions.
+
+###Tools and Techniques
+
+Some of the modeling and material application techniques I experimented with were inefficient and required extensive troubleshooting. The time spent resolving issues with mesh geometry, materials, and lighting could have been better allocated toward environmental development. In future projects, I would establish a more consistent asset development workflow and verify compatibility with the game engine before incorporating assets into the level.
