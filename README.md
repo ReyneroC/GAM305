@@ -451,4 +451,7 @@ Although Unreal Engine, GitHub, and Discord were beneficial, the extensive time 
 
 ###Beta Completion and Final Release Schedule
 
+
+## Module 6 Individual Contribution: Helped make the HUD font stand out to match my design of the main menu 
+
 The project has progressed into the Beta stage, with the five-room environment established and player progression through locked doors and keys implemented. The remaining development period should focus on completing gameplay integration, resolving outstanding bugs, refining environmental presentation, and conducting comprehensive playtesting. The priority moving forward is ensuring that all gameplay mechanics function cohesively and that the project meets the final release requirements.
