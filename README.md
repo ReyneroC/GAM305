@@ -479,3 +479,31 @@ In future projects, I would establish an organized asset library, standardized a
 ###Tools and Techniques
 
 Some of the modeling and material application techniques I experimented with were inefficient and required extensive troubleshooting. The time spent resolving issues with mesh geometry, materials, and lighting could have been better allocated toward environmental development. In future projects, I would establish a more consistent asset development workflow and verify compatibility with the game engine before incorporating assets into the level.
+
+###LATE SUBMISSION Module Five Project Log – Team Reflection
+
+Cashis Reynero
+
+###What Went Well
+
+Our team made considerable progress integrating independently developed gameplay systems into a shared environment. Angel took the initiative to reorganize our GitHub project board, establish clearer responsibilities, and assist with programming and integration. I completed the design of all five rooms and established functional locked doors and corresponding keys. Our team also demonstrated a willingness to assist one another when technical difficulties arose or personal obligations affected individual availability.
+
+###What Went Wrong
+
+We experienced difficulties merging branches, maintaining current versions of the project, and resolving Blueprint errors. Certain gameplay mechanics were developed independently, which created additional challenges when integrating them into the main level. During testing, I encountered difficulties interacting with keys, rings, and matching cards. Uneven workload distribution also placed additional pressure on individual team members as the deadline approached.
+
+###Integration of Previous Evaluations
+
+Following our previous evaluations, we implemented a more structured approach to project management through GitHub. Tasks, priorities, responsibilities, and deadlines became better organized. We also increased communication regarding gameplay requirements and technical integration. These changes helped us identify outstanding development tasks and determine where additional assistance was necessary.
+
+###What I Would Do Differently
+
+I would establish a consistent integration and testing schedule rather than allowing independently developed systems to accumulate before merging them. I would also require each gameplay mechanic to be tested within the primary level at regular intervals. This would allow the team to identify compatibility issues earlier and reduce the amount of troubleshooting required near submission deadlines.
+
+###Tools and Techniques
+
+Developing gameplay mechanics within separate testing environments was useful for isolated testing but created complications when transferring those mechanics into the primary level. Additionally, repeatedly downloading repository files to obtain current versions of the project was inefficient. Establishing standardized GitHub procedures and maintaining a consistent shared testing environment would improve development efficiency.
+
+###Beta Development and Final Release Schedule
+
+The project has progressed through the primary level design, core gameplay development, and substantial systems integration. All five rooms have been constructed, with carnival-inspired challenges involving a maze, target shooting, card matching, ring tossing, and a bed-of-nails obstacle course. The remaining development priorities are completing puzzle integration, verifying enemy behavior, establishing the final victory condition, and conducting comprehensive gameplay testing before the final release.
